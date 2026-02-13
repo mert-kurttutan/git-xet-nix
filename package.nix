@@ -6,10 +6,10 @@
 }:
 
 let
-  version = "0.2.0";
+  version = "0.2.1";
   src = fetchurl {
     url = "https://github.com/huggingface/xet-core/releases/download/git-xet-v${version}/git-xet-linux-x86_64.zip";
-    sha256 = "sha256-gPHYIux73/llKreEPNo0bR51K4fyUQnk4EAC6gi4Gw0=";
+    sha256 = "sha256-5jVNVXBMyDjR/u157ie5uJ2ndSrpi9g99Xl8GAcA/bE=";
   };
 
 in
